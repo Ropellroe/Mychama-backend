@@ -34,7 +34,7 @@ jobs:
           pip install pip-audit bandit
 
       - name: Secret scan
-        uses: gitleaks/gitleaks-action@v2
+        uses: gitleaks/gitleaks-action@v3
 
       - name: Dependency vulnerabilities
         run: pip-audit -r requirements.txt
